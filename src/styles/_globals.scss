@@ -1,0 +1,47 @@
+@use "./helpers" as *;
+
+html {
+    background-color: var(--color-white);
+}
+
+body {
+    font-weight: var(--font-weight-medium);
+    font-size: fluid(20, 16);
+    color: var(--color-black);
+    font-family: var(--font-family-base);
+    line-height: 1;
+}
+
+h1 {
+    font-size: rem(36);
+}
+
+h2 {
+    font-size: rem(24);
+}
+
+a,
+button,
+label,
+input,
+textarea,
+select,
+svg * {
+    transition-duration: var(--transition-duration);
+}
+
+button {
+    padding: 0;
+    background-color: transparent;
+    border: none;
+}
+
+input {
+    font-family: var(--font-family-secondary);
+}
+
+:focus-visible {
+    outline: rem(2) dashed var(--color-purple);
+    outline-offset: rem(2);
+    transition-duration: 0s !important;
+}

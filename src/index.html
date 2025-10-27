@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./styles/main.css">
+    <script type="module" src="./script.js" defer></script>
+</head>
+<body>
+    <div class="weather" aria-labelledby="weather-title" data-js-weather>
+        <div class="weather__inner container">
+            <div class="weather__header">
+                <h1 class="weather__title" id="weather-title">Weather App</h1>
+                <form class="weather__form" data-js-weather-form>
+                    <div class="weather__field field">
+                        <label for="add-city" class="field__label visually-hidden">Input city</label>
+                        <input class="field__input" id="add-city" placeholder="Search city..." data-js-weather-form-input autocomplete="off">
+                    </div>
+                    <button type="submit" class="weather__form-button button" data-js-weather-form-button>Add City</button>
+                </form>
+            </div>
+            <div class="weather__body">
+                <ul class="weather__list" aria-live="polite" data-js-weather-list></ul>
+                <div class="weather__empty-block" data-js-weather-empty>
+                    <img src="./images/empty-image.svg" alt="" width="221" height="174" loading="lazy" class="weather__image">
+                    <p class="weather__empty-message">Empty...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

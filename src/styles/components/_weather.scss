@@ -1,0 +1,55 @@
+@use "../helpers" as *;
+
+.weather {
+    --weatherListRowGap: #{rem(17)};
+
+    padding-block: rem(40);
+
+    &__inner {
+        @include flex {
+            flex-direction: column;
+            row-gap: rem(30);
+        }
+    }
+
+    &__header {
+        @include flex(center) {
+            flex-direction: column;
+            row-gap: rem(18);
+        }
+    }
+
+    &__form {
+        @include flex(center) {
+            column-gap: rem(16);
+        };
+
+        width: 100%;
+    }
+
+    &__body {
+        @include flex(center) {
+            flex-direction: column;
+        };
+    }
+
+    &__list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: rem(15);
+
+        width: 100%;
+        max-width: rem(520);
+    }
+
+    &__empty-block {
+        @include flex(center) {
+            flex-direction: column;
+            row-gap: rem(20);
+        }
+
+        &.is-hidden {
+            display: none;
+        }
+    }
+}

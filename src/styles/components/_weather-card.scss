@@ -1,0 +1,36 @@
+@use "../helpers" as *;
+
+.weather-card {
+    @include flex {
+        flex-direction: column;
+        row-gap: rem(16);
+    }
+
+    background-color: var(--color-grey);
+    border-radius: var(--border-radius-5);
+    padding: rem(24);
+
+    &__header {
+        @include flex {
+            flex-direction: column;
+            row-gap: rem(8);
+        }
+    }
+
+    &__temp {
+        font-size: rem(48);
+    }
+
+    &__body {
+        @include flex {
+            flex-direction: column;
+            row-gap: rem(8);
+        }
+    }
+
+    &__info {
+        @include flex(center) {
+            column-gap: rem(8);
+        }
+    }
+}

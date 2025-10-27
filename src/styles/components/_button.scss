@@ -1,0 +1,22 @@
+@use "../helpers" as *;
+
+.button {
+    background-color: var(--color-purple);
+    border: var(--border);
+    height: var(--height-elements);
+    padding-inline: rem(22);
+    border-radius: var(--border-radius-5);
+    color: var(--color-white);
+    font-size: rem(18);
+    flex-shrink: 0;
+
+    @include hover {
+        box-shadow: var(--box-shadow);
+        background-color: transparent;
+        color: var(--color-purple)
+    }
+
+    &:active {
+        scale: .9;
+    }
+}

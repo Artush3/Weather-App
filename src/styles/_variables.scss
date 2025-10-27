@@ -1,0 +1,31 @@
+@use "./helpers" as *;
+
+:root {
+    --color-white: #F7F7F7;
+    --color-purple: #6C63FF;
+    --color-purple-alt1: #534CC2;
+    --color-purple-alt2: #5850DD;
+    --color-red: #E50000;
+    --color-grey: #CDCDCD;
+    --color-purple-alt3: #C3C1E5;
+
+    --box-shadow: #{0 0 rem(4) 0 var(--color-purple)};
+
+    --font-family-base: 'Kanit', sans-serif;
+    --font-family-secondary: 'Inter', sans-serif;
+
+    --height-elements: #{rem(38)};
+
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+
+    --border: #{rem(1) solid var(--color-purple)};
+
+    --border-radius-5: #{rem(5)};
+    --border-radius-2: #{rem(2)};
+
+    --transition-duration: .2s;
+
+    --container-width: #{rem(750)};
+    --container-padding-x: #{rem(15)};
+}
